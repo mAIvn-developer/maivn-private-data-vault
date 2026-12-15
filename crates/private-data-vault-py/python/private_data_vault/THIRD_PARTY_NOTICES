@@ -1,8 +1,8 @@
 THIRD-PARTY NOTICES FOR PRIVATE-DATA-VAULT
 
 Applies to the private-data-vault Python wheel and source distribution.
-Cargo.lock SHA-256: 7bd71899e1529d48017a096c90e00bea04fd310a7842b3f6448c4a034ce96401
-Normal dependency closure SHA-256: 0b3e5c53ac13934bdedb16ad0f732c714ebf7401763a3daad502c3506b67853c (160 crates; Linux + Windows union)
+Cargo.lock SHA-256: 3a3c3644f9028e78bd049a300bb42f5386d2005ff9ab751fe3c6c0f663f0ec33
+Normal dependency closure SHA-256: 76791ee6a05c084b6ed7db53a39b5ce1159077a779c73a6db89499b919465ba7 (160 crates; Linux + Windows union)
 Build-only dependencies are excluded. License and notice files are copied verbatim from the resolved crates.io cache.
 
 ================================================================
@@ -17178,7 +17178,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: libc@0.2.173
+Package: libc@0.2.191
 SPDX expression: MIT OR Apache-2.0
 Upstream: https://github.com/rust-lang/libc
 
@@ -17360,8 +17360,8 @@ TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
 END OF TERMS AND CONDITIONS
 
---- LICENSE-MIT (SHA-256: a8d47ff51ca256f56a8932dba07660672dbfe3004257ca8de708aac1415937a1) ---
-Copyright (c) 2014-2020 The Rust Project Developers
+--- LICENSE-MIT (SHA-256: 123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e) ---
+Copyright (c) The Rust Project Developers
 
 Permission is hereby granted, free of charge, to any
 person obtaining a copy of this software and associated
@@ -17388,7 +17388,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: linux-raw-sys@0.9.4
+Package: linux-raw-sys@0.12.1
 SPDX expression: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
 Upstream: https://github.com/sunfishcode/linux-raw-sys
 
@@ -21400,7 +21400,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: pin-project-lite@0.2.17
+Package: pin-project-lite@0.2.19
 SPDX expression: Apache-2.0 OR MIT
 Upstream: https://github.com/taiki-e/pin-project-lite
 
@@ -22545,7 +22545,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: private-data-vault-core@0.1.1
+Package: private-data-vault-core@0.1.3
 SPDX expression: Apache-2.0
 Upstream: https://github.com/mAIvn-developer/maivn-private-data-vault
 
@@ -25189,7 +25189,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: rustix@1.0.7
+Package: rustix@1.1.6
 SPDX expression: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT
 Upstream: https://github.com/bytecodealliance/rustix
 
@@ -25909,7 +25909,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: serde_core@1.0.229
+Package: serde_core@1.0.230
 SPDX expression: MIT OR Apache-2.0
 Upstream: https://github.com/serde-rs/serde
 
@@ -26117,7 +26117,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: serde_derive@1.0.229
+Package: serde_derive@1.0.230
 SPDX expression: MIT OR Apache-2.0
 Upstream: https://github.com/serde-rs/serde
 
@@ -26325,7 +26325,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: serde_json@1.0.151
+Package: serde_json@1.0.157
 SPDX expression: MIT OR Apache-2.0
 Upstream: https://github.com/serde-rs/json
 
@@ -26741,7 +26741,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 ================================================================
-Package: serde@1.0.229
+Package: serde@1.0.230
 SPDX expression: MIT OR Apache-2.0
 Upstream: https://github.com/serde-rs/serde
 

@@ -16,8 +16,8 @@ function Test-RustStandardLibraryMaterials {
     $expected = @{ $apache[0].FullName = 'a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2'; $mit[0].FullName = '23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3'; $copyright = '0a65bb747c49c7bb816cbc7188319bd6e4e8d08091c1190b8a3c0971c47968ed' }
     foreach ($path in $expected.Keys) { if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLowerInvariant() -ne $expected[$path]) { throw "Rust standard-library material changed: $path" } }
 }
-$expectedLock = '7bd71899e1529d48017a096c90e00bea04fd310a7842b3f6448c4a034ce96401'
-$expectedClosure = '0b3e5c53ac13934bdedb16ad0f732c714ebf7401763a3daad502c3506b67853c'
+$expectedLock = '3a3c3644f9028e78bd049a300bb42f5386d2005ff9ab751fe3c6c0f663f0ec33'
+$expectedClosure = '76791ee6a05c084b6ed7db53a39b5ce1159077a779c73a6db89499b919465ba7'
 if ((Get-FileHash (Join-Path $vaultRoot 'Cargo.lock') -Algorithm SHA256).Hash.ToLowerInvariant() -ne $expectedLock) { throw 'Cargo.lock changed; regenerate and review THIRD_PARTY_NOTICES.' }
 Push-Location $vaultRoot
 try {

@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-13
+
+### Security
+
+- Updated the Rust dependencies bundled in the Python extension and refreshed
+  the license notices shipped with the wheel and source distribution.
+
 ## [0.1.2] - 2026-11-19
 
 ### Fixed
